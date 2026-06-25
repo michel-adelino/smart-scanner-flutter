@@ -45,7 +45,7 @@ Smart Scanner is a Flutter mobile app for warehouse and field inspections. Scan 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/HussainHr/smart-scanner-flutter.git
+git clone <repository-url>
 cd smart-scanner-flutter
 ```
 
